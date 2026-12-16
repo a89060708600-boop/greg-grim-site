@@ -560,6 +560,38 @@
   .cover-play-toggle:disabled{color:var(--fog);cursor:default}
   .badge--complete{background:var(--cold);color:var(--night)}
   .shelf-note{font-size:1.12rem;color:var(--fog);margin-top:1rem;max-width:38em}
+  .badge--final{color:var(--night);background:var(--lamp)}
+  .shelf--series .book-title{min-height:0}
+  .shelf--series .book-meta{letter-spacing:.025em}
+  @media(min-width:740px){
+    .shelf--series{grid-template-columns:repeat(3,minmax(0,1fr))}
+  }
+  @media(min-width:561px){
+    .shelf--more{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(min-width:990px){
+    .shelf--more{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1.25rem,2.4vw,2rem)}
+  }
+  .registry{
+    display:grid;grid-template-columns:minmax(180px,23%) minmax(0,1fr);
+    gap:clamp(2rem,6vw,5rem);align-items:center;
+    border-block:1px solid var(--line);margin-block:clamp(3rem,6vw,5rem);
+    padding-block:clamp(2.5rem,5vw,4rem);scroll-margin-top:1rem;
+  }
+  .registry h3{font:500 clamp(2.15rem,4vw,3.2rem)/1.15 var(--display);margin-bottom:1.2rem}
+  .registry .eyebrow{letter-spacing:.14em;font-size:.7rem}
+  .registry p{max-width:29em;font-size:clamp(1.15rem,2vw,1.35rem)}
+  .registry p+p{color:var(--fog);margin-top:.65rem}
+  .registry .btn{font-size:.72rem;letter-spacing:.055em;text-align:center;padding-inline:1rem}
+  @media(max-width:739px){
+    .shelf--series{grid-template-columns:1fr;gap:3rem}
+    .shelf--series .book-meta{min-height:0}
+    .shelf--series .book{width:min(100%,360px);margin-inline:auto}
+  }
+  @media(max-width:560px){
+    .registry{grid-template-columns:1fr;gap:1.6rem}
+    .registry>.cover-stage,.registry>.cover-link{width:min(100%,235px);justify-self:center}
+  }
   .practice{display:grid;grid-template-columns:160px minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);border-top:1px solid var(--line);margin-top:4rem;padding-top:3rem;align-items:start}
   .practice h3{font-family:var(--display);font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:500;line-height:1.15;letter-spacing:0;margin-bottom:1rem}
   .practice p{color:var(--fog);max-width:36em;font-size:1.08rem}
@@ -567,7 +599,8 @@
   .practice .eyebrow{font-size:.65rem;margin-bottom:.7rem}
   .practice .start-actions{margin-top:1.4rem}
   .practice .btn{font-size:.68rem;padding:.7rem 1rem}
-  .motion-controls{position:fixed;bottom:1.25rem;right:1.25rem;z-index:110}
+  .nav:has(.motion-toggle){gap:clamp(.65rem,2.4vw,2rem)}
+  .nav:has(.motion-toggle) nav{margin-left:auto}
   .motion-toggle{background:var(--soot);border:1px solid var(--line);color:var(--paper);font-family:var(--mono);font-size:.66rem;padding:.65rem .85rem;min-height:44px;cursor:pointer;letter-spacing:.03em}
   .motion-toggle:hover{border-color:var(--lamp);color:var(--lamp)}
   [hidden]{display:none!important}
@@ -584,10 +617,24 @@
   .reading-hubs{display:flex;gap:1rem 1.75rem;flex-wrap:wrap;justify-content:center;margin-top:2rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em}
   .contact-monogram{width:76px;height:76px;border-radius:50%;display:block;margin:0 auto 1.8rem}
   .dispatch{max-width:38em;margin:0 auto 2.5rem;padding:1.5rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left}
+  .dispatch:has(+.dispatch){margin-bottom:0;border-bottom:0}
   .dispatch-date{display:block;font-family:var(--mono);font-size:.65rem;letter-spacing:.05em;color:var(--fog);margin-bottom:.7rem}
   .dispatch h3{font-family:var(--display);font-weight:500;line-height:1.2;font-size:1.6rem;margin-bottom:.8rem}
   #contact .dispatch p{margin:0;max-width:none;font-size:1.05rem}
 
+  @media (max-width:900px){
+    .motion-toggle{flex:0 0 44px;width:44px;font-size:0;padding:0;border:0;background:transparent;color:var(--lamp)}
+    .motion-toggle::before{content:"";display:block;width:4px;height:14px;border-inline:3px solid;margin:auto}
+    .motion-toggle[aria-pressed="false"]::before{width:0;height:0;border:7px solid transparent;border-left:11px solid;border-right:0}
+  }
+  @media (max-width:680px){
+    .nav:has(.motion-toggle) .nav-secondary{display:none}
+  }
+  @media (max-width:359px){
+    .nav:has(.motion-toggle){padding-inline:.75rem;gap:.45rem}
+    .nav:has(.motion-toggle) .brand{gap:.4rem;font-size:.64rem;letter-spacing:.035em}
+    .nav:has(.motion-toggle) .nav-links{gap:.55rem}
+  }
   @media (max-width:760px){
     #about .grid{grid-template-columns:1fr}
     .start-layout{grid-template-columns:1fr;gap:3rem}
@@ -603,7 +650,6 @@
     .brand-mark{width:30px;height:30px}
     .nav-secondary{display:none}
     .nav-links{gap:.9rem}
-    .motion-controls{bottom:1rem;right:1rem}
     .hero{min-height:100svh;padding:7rem 1rem 4rem}
     .hero-eyebrow{font-size:.63rem;letter-spacing:.2em}
     h1{font-size:clamp(3.4rem,13vw,4.5rem);letter-spacing:.06em}

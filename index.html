@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Грег Грим — тёмная проза. Книги и закулисье</title>
-<meta name="description" content="Официальный сайт Грега Грима. 14 страшных сказок целиком и бесплатно, цикл «Несущие», новые книги и Закулисье Теней.">
+<meta name="description" content="Официальный сайт Грега Грима. 14 страшных сказок целиком и бесплатно, трилогия «Несущие», «Реестр душ» и Закулисье Теней.">
 <meta name="theme-color" content="#0e1116">
 <link rel="canonical" href="https://greggrim.ru/">
 <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
@@ -32,7 +32,7 @@
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://greggrim.ru/#website","url":"https://greggrim.ru/","name":"Грег Грим — тёмная проза","inLanguage":"ru","author":{"@id":"https://greggrim.ru/#author"}},{"@type":"Person","@id":"https://greggrim.ru/#author","name":"Грег Грим","url":"https://greggrim.ru/","image":"https://greggrim.ru/assets/brand/monogram.webp","sameAs":["https://www.litres.ru/author/greg-grim/","https://author.today/u/greggrim_official","https://vk.com/greggrim_official","https://t.me/greggrim_official"]}]}
 </script>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/css/site.css?v=20261106d">
+<link rel="stylesheet" href="/assets/css/site.css?v=20261216b">
 </head>
 <body>
 
@@ -50,6 +50,7 @@
         <li class="nav-secondary"><a href="#contact">Связь</a></li>
       </ul>
     </nav>
+    <button class="motion-toggle" id="motionToggle" type="button" aria-label="Анимация обложек и фона" hidden>Без анимации</button>
   </div>
 </header>
 
@@ -57,7 +58,6 @@
 
   <!-- ХИРО -->
   <section class="hero">
-    <div class="motion-controls"><button class="motion-toggle" id="motionToggle" type="button" hidden>Без анимации</button></div>
     <div class="hero-frame">
       <p class="hero-eyebrow">Писатель · Тёмная проза</p>
       <h1>Грег Грим</h1>
@@ -107,9 +107,9 @@
       <div class="section-head reveal">
         <span class="eyebrow">Книжная полка</span>
         <h2>У каждой двери — своя цена</h2>
-        <p class="shelf-note">Для первого знакомства — <a href="/books/strashnye-skazki/">бесплатные «Страшные сказки»</a>. Для погружения в цикл — <a href="/books/nesushchie/">«Несущие»: порядок чтения и фрагменты</a>.</p>
+        <p class="shelf-note">Для первого знакомства — <a href="/books/strashnye-skazki/">бесплатные «Страшные сказки»</a>. Все три книги <a href="/books/nesushchie/">«Несущих»</a> вышли. Если уже прочли «Мрак, друг мой», <a href="/books/nesushchie/#poka-gorit-svet">переходите к финалу →</a></p>
       </div>
-      <div class="shelf">
+      <div class="shelf shelf--series" role="group" aria-label="Трилогия «Несущие» по порядку">
 
         <article class="book book--featured reveal">
           <a class="cover-link" href="/books/nesushchie/#ukutannaya" aria-label="«Укутанная в ночь»: о книге и фрагмент">
@@ -141,19 +141,41 @@
           <a class="book-link" href="https://www.litres.ru/book/greg-grim/mrak-drug-moy-74000009/" target="_blank" rel="noopener">Читать на Литрес →</a>
         </article>
 
-        <article class="book reveal">
-          <a class="cover-link" href="https://t.me/greggrim_official" target="_blank" rel="noopener" aria-label="Новости о «Реестре душ» в Telegram">
-            <div class="cover cover--img" data-live="/assets/video/reestr-dush-live.mp4">
-              <img class="cover-img" src="/assets/covers/reestr-dush.webp" alt="Реестр душ — обложка новой рукописи Грега Грима" loading="lazy">
+        <article class="book reveal" id="poka-gorit-svet">
+          <a class="cover-link" href="/books/nesushchie/#poka-gorit-svet" aria-label="«Пока горит свет». О книге и фрагмент">
+            <div class="cover cover--img" data-live="/assets/video/poka-gorit-svet-live.mp4">
+              <img class="cover-img" src="/assets/covers/poka-gorit-svet.webp" width="720" height="1080" alt="Обложка «Пока горит свет». Диана у окна, в глубине коридора — силуэт" loading="lazy" decoding="async">
+              <span class="badge badge--final">Финал</span>
               <i class="glare" aria-hidden="true"></i>
             </div>
           </a>
-          <h3 class="book-title">Реестр душ</h3>
-          <p class="book-meta">Самостоятельный роман · Рукопись завершена</p>
-          <p class="book-teaser">Тихая появилась после штампа «отказано». Чтобы остаться, ей придётся стать собой, не заняв чужую жизнь.</p>
-          <a class="book-link" href="https://t.me/greggrim_official" target="_blank" rel="noopener">Новости в Telegram →</a>
+          <h3 class="book-title">Пока горит свет</h3>
+          <p class="book-meta">Несущие · Книга 3 · Полный текст</p>
+          <p class="book-teaser">Маша впервые на этой улице. И точно знает, из какого окна всегда дует.</p>
+          <a class="book-details" href="/books/nesushchie/#poka-gorit-svet">О книге и фрагмент →</a>
+          <a class="book-link" href="https://www.litres.ru/book/greg-grim/poka-gorit-svet-75129982/" target="_blank" rel="noopener">Читать на Литрес →</a>
         </article>
+      </div>
 
+      <article class="registry reveal" id="reestr-dush" aria-labelledby="registry-title">
+        <a class="cover-link" href="https://author.today/work/681255" target="_blank" rel="noopener" aria-label="Читать «Реестр душ» на Author.Today">
+          <div class="cover cover--img" data-live="/assets/video/reestr-dush-live.mp4">
+            <img class="cover-img" src="/assets/covers/reestr-dush.webp" alt="Обложка романа «Реестр душ»" loading="lazy">
+            <i class="glare" aria-hidden="true"></i>
+          </div>
+        </a>
+        <div>
+          <span class="eyebrow">Роман · Все 34 главы</span>
+          <h3 id="registry-title">Реестр душ</h3>
+          <p>На чужом деле поставили штамп «отказано». В углу зала появилась Тихая.</p>
+          <p>У неё нет тела, документов и прошлого. Ей бы для начала, чтобы хоть кто-нибудь её увидел.</p>
+          <div class="start-actions">
+            <a class="btn btn--solid" href="https://author.today/work/681255" target="_blank" rel="noopener">Читать на Author.Today ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="shelf shelf--more" role="group" aria-label="Другие книги">
         <article class="book reveal">
           <a class="cover-link" href="https://www.litres.ru/book/greg-grim/14-gerc-73857393/" target="_blank" rel="noopener">
             <div class="cover cover--img" data-live="/assets/video/14-gerc-live.mp4">
@@ -288,7 +310,8 @@
         <aside class="dossier reveal" aria-label="Маршрут читателя">
           <div class="dossier-title">Если вы здесь впервые</div>
           Начать: <a href="/books/strashnye-skazki/">«Страшные сказки»</a><br>
-          Продолжить: <a href="/books/nesushchie/">цикл «Несущие»</a><br>
+          Продолжить: <a href="/books/nesushchie/">трилогия «Несущие»</a><br>
+          Отдельный роман: <a href="#reestr-dush">«Реестр душ»</a><br>
           Остаться: <a href="#contact">«Закулисье Теней»</a><br>
           Читать: <b>в своём темпе</b><br>
           Свет: <b>на ваше усмотрение</b>
@@ -322,6 +345,11 @@
         <span class="eyebrow">Ближе к автору</span>
         <h2>Закулисье Теней</h2>
       </div>
+      <article class="dispatch" aria-labelledby="finale-title">
+        <span class="dispatch-date">Из закулисья · <time datetime="2026-12-16">16 декабря 2026</time></span>
+        <h3 id="finale-title">Пока горит свет</h3>
+        <p>«Там окно в конце. Из него всегда дует». Вот это «всегда» я бы у Маши и переспросил. <a href="/books/nesushchie/#fragment-svet">Прочитать начало финала «Несущих» →</a></p>
+      </article>
       <article class="dispatch" aria-labelledby="dispatch-title">
         <span class="dispatch-date">Из закулисья · <time datetime="2026-11-07">7 ноября 2026</time></span>
         <h3 id="dispatch-title">Сказки — целиком</h3>
